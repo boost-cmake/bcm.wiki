@@ -44,7 +44,7 @@ target_link_libraries
 * Avoid the `link_libraries()` command.
 * Avoid the `link_directories()` command.
 * No need to call `add_dependencies()`.
-* Use `target_link_libraries` to express director dependencies
+* Use `target_link_libraries` to express direct dependencies
 * Don't abuse requirements! E: `-Wall` is not a requirement
 
 target_include_directories
