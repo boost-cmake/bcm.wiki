@@ -32,38 +32,38 @@ add_library
 
 * Always add namespaced aliases for libraries.
 * When you export `Foo` in namespace `Foo::`, also create an alias `Foo::Foo`
-* Dont’t make libraries STATIC/SHARED unless they cannot be built
+* Dont’t make libraries `STATIC`/`SHARED` unless they cannot be built
 otherwise.
-* Leave the control of BUILD_SHARED_LIBS to your clients!
+* Leave the control of `BUILD_SHARED_LIBS` to your clients!
 
 target_link_libraries
 ---------------------
 
 * Prefer to link against namespaced targets.
 * Specify the dependencies are private or public.
-* Avoid the link_libraries() command.
-* Avoid the link_directories() command.
-* No need to call add_dependencies().
+* Avoid the `link_libraries()` command.
+* Avoid the `link_directories()` command.
+* No need to call `add_dependencies()`.
 * Use `target_link_libraries` to express director dependencies
 * Don't abuse requirements! E: `-Wall` is not a requirement
 
 target_include_directories
 --------------------------
 
-* Avoid the include_directories() command.
+* Avoid the `include_directories()` command.
 
 target_compile_definitions
 --------------------------
 
-* Avoid the add_definitions() command.
-* Avoid adding definitions to CMAKE_<LANG>_FLAGS.
+* Avoid the `add_definitions()` command.
+* Avoid adding definitions to `CMAKE_<LANG>_FLAGS`.
 
 target_compile_options
 ----------------------
 
 * Wrap compiler specific options in an appropriate condition.
-* Avoid the add_compile_options() command.
-* Avoid adding options to CMAKE_<LANG>_FLAGS.
+* Avoid the `add_compile_options()` command.
+* Avoid adding options to `CMAKE_<LANG>_FLAGS`.
 
 Goal: no custom variables
 -------------------------
