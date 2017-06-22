@@ -1,7 +1,7 @@
 Cmake best practices and guidelines
 ===================================
 
-This goes over cmake best practices and guidelines from Daniel Pfeifer's talks on cmake: [Effective cmake](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0ahUKEwicnNis6NHUAhXHy4MKHcoaCCMQtwIILzAB&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbsXLMQ6WgIk&usg=AFQjCNEK2M-YAds_CfMklkBuvFy9LSqCxA) and [Cmake introduction and best practices](https://www.slideshare.net/DanielPfeifer1/cmake-48475415)
+This goes over cmake best practices and guidelines from Daniel Pfeifer's talks on cmake: [Effective cmake](https://www.youtube.com/watch?v=bsXLMQ6WgIk) and [Cmake introduction and best practices](https://www.slideshare.net/DanielPfeifer1/cmake-48475415)
 
 cmake_minimum_required
 ----------------------
